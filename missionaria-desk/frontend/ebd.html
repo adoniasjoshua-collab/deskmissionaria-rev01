@@ -1,0 +1,123 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MissionariaDesk | EBD</title>
+  <link rel="stylesheet" href="../assets/css/igreja.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/dashboard.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">IM</div>
+        <div>
+          <p class="brand-name">Igreja Missionaria</p>
+          <p class="brand-tag">MissionariaDesk</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Painel</a>
+        <a href="membros.html">Membros</a>
+        <a href="jovens.html">Jovens</a>
+        <a href="visitantes.html">Visitantes</a>
+        <a href="ebd.html">EBD</a>
+        <a href="cultos.html">Cultos</a>
+        <a href="dizimos.html">Dizimos</a>
+        <a href="saidas.html">Saídas</a>
+        <a href="relatorios.html">Relatórios</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <div>
+        <p class="eyebrow">Ensino</p>
+        <h1 class="page-title">EBD</h1>
+        <p class="page-lead">Acompanhe turmas, professores e numero de alunos.</p>
+        <p class="summary-meta">Atualizado <span data-updated>--</span></p>
+      </div>
+      <div class="mini-card">
+        <p class="mini-label">Turmas ativas</p>
+        <p class="mini-value" data-count="turmas">--</p>
+        <p class="mini-meta">Alunos: <span data-count="alunos">--</span></p>
+      </div>
+    </section>
+
+    <section class="data-table">
+      <table class="table" id="ebd-table">
+        <thead>
+          <tr>
+            <th>Classe</th>
+            <th>Professor</th>
+            <th>Horario</th>
+            <th>Alunos</th>
+            <th>Sala</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <p class="status" data-status></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>MissionariaDesk <span data-year></span></p>
+      <p class="footer-note">Organizacao das turmas da EBD. Pr. Deusimar · Canaa dos Carajas - PA.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script type="module" src="../assets/js/dataLoader.js" defer></script>
+  <script type="module" src="../assets/js/ebd.js" defer></script>
+  <!-- FAB + Modal + forms init -->
+  <button id="fab-add" class="fab" data-sector="ebd" aria-label="Adicionar turma">+</button>
+    <style>
+      /* Critical inline fallback styles for modal (highest priority) */
+      #modal-add{position:fixed;inset:0;z-index:9999;display:none}
+      #modal-add[aria-hidden="false"]{display:flex;align-items:center;justify-content:center;padding:20px}
+      #modal-add .modal-dialog{width:min(640px,96%);margin:0 auto;background:#fff;border-radius:12px;padding:16px;box-shadow:0 12px 30px rgba(0,0,0,0.12);max-height:80vh;overflow:auto}
+      #modal-add .modal-backdrop{position:absolute;inset:0;background:rgba(0,0,0,0.35)}
+      #modal-add .modal-form input,#modal-add .modal-form select,#modal-add .modal-form textarea{width:100%;padding:8px;border:1px solid #e6e9ef;border-radius:6px;background:#fff}
+    </style>
+  <div id="modal-add" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-add-title">
+      <header class="modal-header">
+        <h3 id="modal-add-title">Adicionar item</h3>
+        <button class="modal-close" data-close aria-label="Fechar">✕</button>
+      </header>
+      <form id="add-form" class="modal-form">
+        <label for="sector">Setor</label>
+        <select id="sector" name="sector" required>
+          <option value="membros">Membros</option>
+          <option value="jovens">Jovens</option>
+          <option value="visitantes">Visitantes</option>
+          <option value="cultos">Cultos</option>
+          <option value="dizimos">Dízimos</option>
+          <option value="ebd">EBD</option>
+        </select>
+        <div id="fields-container"></div>
+        <div class="form-row">
+          <button type="submit" class="btn-primary">Salvar</button>
+          <button type="button" class="btn-secondary" data-close>Cancelar</button>
+          <button type="button" class="btn-danger" data-delete style="display:none">Excluir</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script type="module">
+    import { initForms } from '../assets/js/forms.js';
+    window.initForms = initForms;
+    window.addEventListener('DOMContentLoaded', () => initForms());
+  </script>
+</body>
+</html>
+
+

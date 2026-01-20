@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-01-20",
+  "turmas": [
+    {
+      "id": 1,
+      "classe": "Jovens",
+      "professor": "Prof 1",
+      "horario": "Qua 19:30",
+      "alunos": 13,
+      "sala": "Sala 1"
+    },
+    {
+      "id": 2,
+      "classe": "Jovens",
+      "professor": "Prof 2",
+      "horario": "Qua 19:30",
+      "alunos": 16,
+      "sala": "Sala 2"
+    },
+    {
+      "id": 3,
+      "classe": "Adolescentes",
+      "professor": "Prof 3",
+      "horario": "Dom 09:00",
+      "alunos": 15,
+      "sala": "Sala 3"
+    },
+    {
+      "id": 4,
+      "classe": "Adultos",
+      "professor": "Prof 4",
+      "horario": "Qua 19:30",
+      "alunos": 13,
+      "sala": "Sala 4"
+    },
+    {
+      "id": 5,
+      "classe": "Adultos",
+      "professor": "Prof 5",
+      "horario": "Qua 19:30",
+      "alunos": 14,
+      "sala": "Sala 5"
+    },
+    {
+      "id": 6,
+      "classe": "Casais",
+      "professor": "Prof 6",
+      "horario": "Dom 09:00",
+      "alunos": 14,
+      "sala": "Sala 6"
+    },
+    {
+      "id": 7,
+      "classe": "Adultos",
+      "professor": "Prof 7",
+      "horario": "Qua 19:30",
+      "alunos": 16,
+      "sala": "Sala 7"
+    },
+    {
+      "id": 8,
+      "classe": "Adolescentes",
+      "professor": "Prof 8",
+      "horario": "Dom 09:00",
+      "alunos": 20,
+      "sala": "Sala 8"
+    }
+  ]
+}

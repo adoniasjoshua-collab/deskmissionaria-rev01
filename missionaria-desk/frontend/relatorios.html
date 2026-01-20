@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MissionariaDesk | Relatórios</title>
+  <link rel="stylesheet" href="../assets/css/igreja.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">IM</div>
+        <div>
+          <p class="brand-name">Igreja Missionaria</p>
+          <p class="brand-tag">MissionariaDesk</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">Painel</a>
+        <a href="membros.html">Membros</a>
+        <a href="jovens.html">Jovens</a>
+        <a href="visitantes.html">Visitantes</a>
+        <a href="ebd.html">EBD</a>
+        <a href="cultos.html">Cultos</a>
+        <a href="dizimos.html">Dizimos</a>
+        <a href="saidas.html">Saídas</a>
+        <a href="relatorios.html" class="active">Relatórios</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Relatórios</p>
+        <h1 class="hero-title">Exportar e imprimir</h1>
+        <p class="hero-lead">Gere PDF (imprimir) ou exporte CSV para compartilhar com liderança.</p>
+      </div>
+      <div class="report-actions">
+        <button class="btn-primary" id="btn-print" data-print="resumo">Imprimir / PDF</button>
+      </div>
+    </section>
+
+    <section class="filter-bar">
+      <div class="filter-label">Intervalo:</div>
+      <div class="filter-chips" role="group" aria-label="Filtros de tempo">
+        <button type="button" class="chip-btn" data-range="7d">7 dias</button>
+        <button type="button" class="chip-btn" data-range="30d">30 dias</button>
+        <button type="button" class="chip-btn" data-range="6m">6 meses</button>
+        <button type="button" class="chip-btn" data-range="12m">12 meses</button>
+        <button type="button" class="chip-btn" data-range="all">Tudo</button>
+      </div>
+      <div class="filter-meta" data-range-label>Aplicando 30 dias</div>
+    </section>
+
+    <section class="cards report-cards">
+      <article class="card">
+        <p class="card-title">Resumo rápido</p>
+        <p class="sub">Base + histórico (filtros atuais)</p>
+        <ul class="report-list" id="report-summary"></ul>
+      </article>
+      <article class="card">
+        <p class="card-title">Exportar CSV</p>
+        <p class="sub">Baixe listas completas</p>
+        <div class="report-buttons">
+          <button class="chip-btn" data-export="membros">Membros</button>
+          <button class="chip-btn" data-export="visitantes">Visitantes</button>
+          <button class="chip-btn" data-export="jovens">Jovens</button>
+          <button class="chip-btn" data-export="cultos">Cultos</button>
+          <button class="chip-btn" data-export="dizimos">Dizimos</button>
+          <button class="chip-btn" data-export="ebd">EBD</button>
+          <button class="chip-btn" data-export="saidas">Saídas</button>
+        </div>
+      </article>
+      <article class="card">
+        <p class="card-title">Gerar PDF</p>
+        <p class="sub">Use a impressão do navegador (Ctrl+P / salvar em PDF)</p>
+        <div class="report-buttons">
+          <button class="chip-btn" data-print="resumo">Resumo geral</button>
+          <button class="chip-btn" data-print="membros">Membros</button>
+          <button class="chip-btn" data-print="visitantes">Visitantes</button>
+          <button class="chip-btn" data-print="jovens">Jovens</button>
+          <button class="chip-btn" data-print="cultos">Cultos</button>
+          <button class="chip-btn" data-print="dizimos">Dizimos</button>
+          <button class="chip-btn" data-print="ebd">EBD</button>
+          <button class="chip-btn" data-print="saidas">Saídas</button>
+        </div>
+        <p class="panel-meta" style="margin-top:8px;">Dica: escolha o layout A4 e margens estreitas para melhor resultado.</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title">Notas</h2>
+      <ul class="panel-list">
+        <li>O PDF usa a impressão do navegador (Ctrl+P) com layout otimizado.</li>
+        <li>CSV abre em Excel/Planilhas Google.</li>
+        <li>Dados consideram o modo atual (Demo ou Real) e o histórico local.</li>
+      </ul>
+    </section>
+
+    <p class="status" data-status></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>MissionariaDesk <span data-year></span></p>
+      <p class="footer-note">Relatórios locais para acompanhamento interno.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="../assets/js/dataLoader.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script type="module" src="../assets/js/reports.js"></script>
+</body>
+</html>

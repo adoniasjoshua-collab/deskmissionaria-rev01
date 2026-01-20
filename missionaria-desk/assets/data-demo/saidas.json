@@ -1,0 +1,181 @@
+{
+  "updatedAt": "2026-01-20",
+  "saidas": [
+    {
+      "id": 1,
+      "data": "2025-12-21",
+      "categoria": "Utilidades",
+      "descricao": "Despesa 571",
+      "valor": 1817,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 2,
+      "data": "2026-01-05",
+      "categoria": "Manutencao",
+      "descricao": "Despesa 962",
+      "valor": 924,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 3,
+      "data": "2025-12-25",
+      "categoria": "Eventos",
+      "descricao": "Despesa 39",
+      "valor": 1698,
+      "responsavel": "Tesouraria"
+    },
+    {
+      "id": 4,
+      "data": "2026-01-08",
+      "categoria": "Eventos",
+      "descricao": "Despesa 203",
+      "valor": 1767,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 5,
+      "data": "2026-01-10",
+      "categoria": "Ajuda Social",
+      "descricao": "Despesa 792",
+      "valor": 612,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 6,
+      "data": "2025-12-30",
+      "categoria": "Utilidades",
+      "descricao": "Despesa 674",
+      "valor": 267,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 7,
+      "data": "2025-09-30",
+      "categoria": "Material",
+      "descricao": "Despesa 226",
+      "valor": 672,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 8,
+      "data": "2025-10-17",
+      "categoria": "Manutencao",
+      "descricao": "Despesa 56",
+      "valor": 460,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 9,
+      "data": "2025-09-01",
+      "categoria": "Material",
+      "descricao": "Despesa 374",
+      "valor": 1695,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 10,
+      "data": "2025-09-03",
+      "categoria": "Material",
+      "descricao": "Despesa 883",
+      "valor": 2091,
+      "responsavel": "Tesouraria"
+    },
+    {
+      "id": 11,
+      "data": "2025-11-13",
+      "categoria": "Ajuda Social",
+      "descricao": "Despesa 548",
+      "valor": 1947,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 12,
+      "data": "2025-11-02",
+      "categoria": "Utilidades",
+      "descricao": "Despesa 784",
+      "valor": 1335,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 13,
+      "data": "2025-09-18",
+      "categoria": "Manutencao",
+      "descricao": "Despesa 143",
+      "valor": 512,
+      "responsavel": "Tesouraria"
+    },
+    {
+      "id": 14,
+      "data": "2025-12-13",
+      "categoria": "Eventos",
+      "descricao": "Despesa 781",
+      "valor": 1382,
+      "responsavel": "Tesouraria"
+    },
+    {
+      "id": 15,
+      "data": "2025-07-03",
+      "categoria": "Ajuda Social",
+      "descricao": "Despesa 426",
+      "valor": 1337,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 16,
+      "data": "2025-06-22",
+      "categoria": "Utilidades",
+      "descricao": "Despesa 864",
+      "valor": 1315,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 17,
+      "data": "2025-04-05",
+      "categoria": "Material",
+      "descricao": "Despesa 967",
+      "valor": 1925,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 18,
+      "data": "2025-03-14",
+      "categoria": "Material",
+      "descricao": "Despesa 878",
+      "valor": 1168,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 19,
+      "data": "2025-07-18",
+      "categoria": "Manutencao",
+      "descricao": "Despesa 26",
+      "valor": 1165,
+      "responsavel": "Financeiro"
+    },
+    {
+      "id": 20,
+      "data": "2025-08-18",
+      "categoria": "Utilidades",
+      "descricao": "Despesa 12",
+      "valor": 2088,
+      "responsavel": "Lideranca"
+    },
+    {
+      "id": 21,
+      "data": "2025-05-12",
+      "categoria": "Eventos",
+      "descricao": "Despesa 974",
+      "valor": 509,
+      "responsavel": "Tesouraria"
+    },
+    {
+      "id": 22,
+      "data": "2025-04-11",
+      "categoria": "Ajuda Social",
+      "descricao": "Despesa 732",
+      "valor": 2105,
+      "responsavel": "Lideranca"
+    }
+  ]
+}

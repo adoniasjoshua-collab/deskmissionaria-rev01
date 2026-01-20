@@ -1,0 +1,11 @@
+{
+  "appName": "MissionáriaDesk",
+  "churchName": "Igreja Missionária",
+  "pastorName": "Pr. Deusimar",
+  "city": "Canaã dos Carajás - PA",
+  "brand": {
+    "primary": "#1a237e",
+    "accent": "#ffd700",
+    "background": "#1a237e"
+  }
+}

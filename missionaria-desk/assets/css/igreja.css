@@ -1,0 +1,59 @@
+:root {
+  /* Theme tokens */
+  --bg-0: #020512;
+  --bg-1: #060d2a;
+  --bg-2: #0f1b3d;
+  --text-0: #f5f7ff;
+  --text-1: rgba(245, 247, 255, 0.82);
+  --muted: rgba(245, 247, 255, 0.6);
+  --card-bg: rgba(6, 13, 40, 0.85);
+  --card-border: rgba(255, 255, 255, 0.18);
+  --shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+  --accent-blue: #5d7dff;
+  --accent-gold: rgba(215, 176, 81, 0.92);
+  --glow: 0 0 60px rgba(93, 125, 255, 0.45);
+  --font-display: "Playfair Display", "Palatino Linotype", "Times New Roman", serif;
+  --font-body: "Inter", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+
+  /* Drawer tokens */
+  --drawer-bg: linear-gradient(180deg, rgba(8, 12, 28, 0.96), rgba(4, 9, 22, 0.98));
+  --drawer-surface: rgba(255, 255, 255, 0.05);
+  --drawer-border: rgba(255, 255, 255, 0.12);
+  --drawer-shadow: -18px 0 36px rgba(0, 0, 0, 0.6);
+  --drawer-glow: 0 0 22px rgba(93, 125, 255, 0.35);
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(93, 125, 255, 0.25), transparent 35%),
+    linear-gradient(135deg, var(--bg-0), var(--bg-1), var(--bg-2));
+  color: var(--text-0);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02), rgba(0, 0, 0, 0));
+  background-size: 24px 24px, 100%;
+  opacity: 0.8;
+  mix-blend-mode: screen;
+  z-index: -2;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% -20%, rgba(93, 125, 255, 0.25), transparent 40%);
+  opacity: 0.6;
+  filter: blur(4px);
+  z-index: -1;
+}

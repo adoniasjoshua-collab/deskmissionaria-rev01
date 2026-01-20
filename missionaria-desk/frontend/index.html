@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MissionariaDesk | Painel Geral</title>
+  <link rel="stylesheet" href="../assets/css/igreja.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/dashboard.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">IM</div>
+        <div>
+          <p class="brand-name">Igreja Missionaria</p>
+          <p class="brand-tag">MissionariaDesk</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="active">Painel</a>
+        <a href="membros.html">Membros</a>
+        <a href="jovens.html">Jovens</a>
+        <a href="visitantes.html">Visitantes</a>
+        <a href="ebd.html">EBD</a>
+        <a href="cultos.html">Cultos</a>
+        <a href="dizimos.html">Dízimos</a>
+        <a href="saidas.html">Saídas</a>
+        <a href="relatorios.html">Relatórios</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Painel geral</p>
+        <h1 class="hero-title">Visão rápida da igreja</h1>
+        <p class="hero-lead">Painel interno da Igreja Missionaria para acompanhar membros, visitantes, EBD, cultos e dízimos.</p>
+        <p class="summary-meta">Pr. Deusimar – Canaã dos Carajás - PA</p>
+      </div>
+      <div class="hero-card">
+        <p class="hero-label">Próximo culto</p>
+        <p class="hero-value" data-next-culto>Carregando...</p>
+        <p class="hero-meta" data-next-culto-meta></p>
+      </div>
+    </section>
+
+    <section class="topbar">
+      <div>
+        <h1 class="title" id="churchName">Igreja Missionaria</h1>
+        <p class="meta">
+          <span id="pastorName">Pr. Deusimar</span> –
+          <span id="cityName">Canaã dos Carajás - PA</span>
+        </p>
+      </div>
+      <div class="actions">
+        <button class="chip-btn" id="toggle-demo" type="button">
+          Demo: <span class="pill" data-demo-state>--</span>
+        </button>
+        <button class="chip-btn danger" id="clear-local" type="button">
+          Limpar dados locais
+        </button>
+      </div>
+    </section>
+
+    <section class="filter-bar">
+      <div class="filter-label">Intervalo:</div>
+      <div class="filter-chips" role="group" aria-label="Filtros de tempo">
+        <button type="button" class="chip-btn" data-range="7d">7 dias</button>
+        <button type="button" class="chip-btn" data-range="30d">30 dias</button>
+        <button type="button" class="chip-btn" data-range="6m">6 meses</button>
+        <button type="button" class="chip-btn" data-range="12m">12 meses</button>
+        <button type="button" class="chip-btn" data-range="all">Tudo</button>
+      </div>
+      <div class="filter-meta" data-range-label>Aplicando 30 dias</div>
+    </section>
+
+    <section class="grid cards">
+      <article class="card">
+        <p class="card-title">Membros ativos</p>
+        <p class="value" id="membrosAtivos">--</p>
+        <p class="sub">Intercessão de cadastro</p>
+        <div class="spark-mini" data-spark="membros"></div>
+      </article>
+      <article class="card">
+        <p class="card-title">Afastados (+30 dias)</p>
+        <p class="value" id="afastados">--</p>
+        <p class="sub">Precisa de acompanhamento</p>
+        <div class="spark-mini" data-spark="afastados"></div>
+      </article>
+      <article class="card">
+        <p class="card-title">Visitantes (30 dias)</p>
+        <p class="value" id="visitantes30">--</p>
+        <p class="sub">Novos contatos recentes</p>
+        <div class="spark-mini" data-spark="visitantes"></div>
+      </article>
+      <article class="card">
+        <p class="card-title">Média de cultos</p>
+        <p class="value" id="mediaCultos">--</p>
+        <p class="sub">Presentes por culto (últimos 4)</p>
+        <div class="spark-mini" data-spark="cultos"></div>
+      </article>
+      <article class="card">
+        <p class="card-title">Dízimo último mês</p>
+        <p class="value" id="dizimoMes">--</p>
+        <p class="sub">Total consolidado</p>
+        <div class="spark-mini" data-spark="dizimos"></div>
+      </article>
+    </section>
+
+    <section class="summary-grid">
+      <div class="summary-card">
+        <p class="card-label">Membros ativos</p>
+        <p class="card-value" data-card="membros">--</p>
+        <p class="card-meta">Atualizado <span data-card="membros-date">--</span></p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Visitantes</p>
+        <p class="card-value" data-card="visitantes">--</p>
+        <p class="card-meta">Atualizado <span data-card="visitantes-date">--</span></p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Turmas EBD</p>
+        <p class="card-value" data-card="ebd">--</p>
+        <p class="card-meta">Atualizado <span data-card="ebd-date">--</span></p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Jovens</p>
+        <p class="card-value" data-card="jovens">--</p>
+        <p class="card-meta">Atualizado <span data-card="jovens-date">--</span></p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Cultos cadastrados</p>
+        <p class="card-value" data-card="cultos">--</p>
+        <p class="card-meta">Atualizado <span data-card="cultos-date">--</span></p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Lançamentos de dízimos</p>
+        <p class="card-value" data-card="dizimos">--</p>
+        <p class="card-meta">Atualizado <span data-card="dizimos-date">--</span></p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Saídas registradas</p>
+        <p class="card-value" data-card="saidas">--</p>
+        <p class="card-meta">Atualizado <span data-card="saidas-date">--</span></p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Saldo líquido</p>
+        <p class="card-value" data-card="saldo">--</p>
+        <p class="card-meta">Atualizado <span data-card="saldo-date">--</span></p>
+      </div>
+    </section>
+
+    <section class="charts-grid">
+      <article class="panel">
+        <h2 class="panel-title">Dízimos (últimos meses)</h2>
+        <div class="panel-chart" data-chart="dizimos-trend" aria-label="Tendência de dízimos (meses recentes)"></div>
+        <p class="panel-meta">Total acumulado</p>
+        <p class="panel-value" data-dizimos-total>--</p>
+        <ul class="panel-list" data-dizimos-list></ul>
+      </article>
+      <article class="panel">
+        <h2 class="panel-title">Presença em cultos</h2>
+        <div class="panel-chart" data-chart="cultos-trend" aria-label="Presenças por culto (últimos)"></div>
+        <p class="panel-meta">Últimos cultos registrados</p>
+        <ul class="panel-list" data-cultos-list></ul>
+      </article>
+      <article class="panel">
+        <h2 class="panel-title">Visitantes</h2>
+        <div class="panel-chart" data-chart="visitantes-trend" aria-label="Visitantes por mês (recentes)"></div>
+        <p class="panel-meta">Entradas recentes</p>
+        <ul class="panel-list" data-visitantes-list></ul>
+      </article>
+      <article class="panel">
+        <h2 class="panel-title">Membros (ativos vs afastados)</h2>
+        <div class="panel-chart" data-chart="membros-trend" aria-label="Membros ativos e afastados"></div>
+        <p class="panel-meta">Distribuição atual</p>
+      </article>
+      <article class="panel">
+        <h2 class="panel-title">Jovens</h2>
+        <div class="panel-chart" data-chart="jovens-trend" aria-label="Participação de jovens (recentes)"></div>
+        <p class="panel-meta">Entradas recentes</p>
+        <ul class="panel-list" data-jovens-list></ul>
+      </article>
+      <article class="panel">
+        <h2 class="panel-title">Pulso da igreja</h2>
+        <div class="panel-chart donut-chart" data-chart="pulse-donut" aria-label="Pulso geral (ativos, afastados, visitantes, cultos)"></div>
+        <p class="panel-meta">Composição atual por prioridade</p>
+        <ul class="panel-list" data-pulse-legend></ul>
+      </article>
+    </section>
+
+    <p class="status" data-status></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>MissionariaDesk <span data-year></span></p>
+      <p class="footer-note">Painel local para acompanhamento interno. Pr. Deusimar – Canaã dos Carajás - PA.</p>
+    </div>
+  </footer>
+
+  <!-- Floating action button to add entries -->
+  <button id="fab-add" class="fab" aria-label="Adicionar">
+    +
+  </button>
+
+  <!-- Modal - Add Entry -->
+  <div id="modal-add" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-add-title">
+      <header class="modal-header">
+        <h3 id="modal-add-title">Adicionar item</h3>
+        <button class="modal-close" data-close aria-label="Fechar">×</button>
+      </header>
+      <style>
+        /* Critical inline fallback styles for modal (highest priority) */
+        #modal-add{position:fixed;inset:0;z-index:9999;display:none}
+        #modal-add[aria-hidden="false"]{display:flex;align-items:center;justify-content:center;padding:20px}
+        #modal-add .modal-dialog{width:min(640px,96%);margin:0 auto;background:#fff;border-radius:12px;padding:16px;box-shadow:0 12px 30px rgba(0,0,0,0.12);max-height:80vh;overflow:auto}
+        #modal-add .modal-backdrop{position:absolute;inset:0;background:rgba(0,0,0,0.35)}
+        #modal-add .modal-form input,#modal-add .modal-form select,#modal-add .modal-form textarea{width:100%;padding:8px;border:1px solid #e6e9ef;border-radius:6px;background:#fff}
+      </style>
+      <form id="add-form" class="modal-form">
+        <label for="sector">Setor</label>
+        <select id="sector" name="sector" required>
+          <option value="membros">Membros</option>
+          <option value="jovens">Jovens</option>
+          <option value="visitantes">Visitantes</option>
+          <option value="cultos">Cultos</option>
+          <option value="dizimos">Dízimos</option>
+          <option value="saidas">Saídas</option>
+          <option value="ebd">EBD</option>
+        </select>
+
+        <div id="fields-container"></div>
+
+        <div class="form-row">
+          <button type="submit" class="btn-primary">Salvar</button>
+          <button type="button" class="btn-secondary" data-close>Cancelar</button>
+          <button type="button" class="btn-danger" data-delete style="display:none">Excluir</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="../assets/js/dataLoader.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script type="module" src="../assets/js/dashboard.js" defer></script>
+  <script type="module" src="../assets/js/forms.js" defer></script>
+  <script type="module">
+    import { initForms } from '../assets/js/forms.js';
+    window.addEventListener('DOMContentLoaded', () => initForms());
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicializando MissionáriaDesk...</title>
+    
+    <!-- 1. Redirecionamento via Meta Tag (Fallback para navegadores antigos/lentos) -->
+    <meta http-equiv="refresh" content="0;url=missionaria-desk/frontend/index.html">
+
+    <!-- 2. Redirecionamento via JavaScript (Método Preferencial) -->
+    <script type="text/javascript">
+        // window.location.replace() é superior ao .href pois substitui o histórico.
+        // Isso impede que o botão "Voltar" do navegador prenda o usuário num loop.
+        window.location.replace("missionaria-desk/frontend/index.html");
+    </script>
+
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background: #f4f4f4; color: #555; }
+        .loader { border: 4px solid #ddd; border-top: 4px solid #333; border-radius: 50%; width: 30px; height: 30px; animation: spin 1s linear infinite; margin-right: 10px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div class="loader"></div>
+    <p>Carregando aplicação...</p>
+    
+    <!-- 3. Link Manual (Segurança) -->
+    <noscript>
+        <p>Se não redirecionar, <a href="missionaria-desk/frontend/index.html">clique aqui</a>.</p>
+    </noscript>
+</body>
+</html>
